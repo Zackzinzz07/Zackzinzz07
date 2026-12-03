@@ -27,7 +27,7 @@ Hoje meu foco é atendimento com IA. Uso agentes no dia a dia para programar, e 
 <h2><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2000&pause=1000&color=60A5FA&vCenter=true&repeat=false&width=400&height=40&lines=Experience" alt="Experience" /></h2>
 
 <h3>Mota &amp; Advogados Associados</h3>
-<p><i>Estágio em Tecnologia · nov/2026 até hoje</i></p>
+<p><i>Estágio em Tecnologia · out/2026 atual</i></p>
 <p>Trabalho no atendente de IA do WhatsApp. Minha parte recente foi a leitura de anexos: registrar a mídia que chega, ler com o Gemini, controlar limite e cache e esconder números de documentos. Está em homologação.<br/>
 Também participo do CRM jurídico com agentes e trabalho em integrações e filas de processos.</p>
 
@@ -41,7 +41,7 @@ Também participo do CRM jurídico com agentes e trabalho em integrações e fil
 </p>
 
 <h3>MTEC</h3>
-<p><i>Estágio em Desenvolvimento · mai/2026 a nov/2026</i></p>
+<p><i>Estágio em Desenvolvimento · mai/2026 a out/2026</i></p>
 <p>Automações para a equipe de licitações públicas: o BotLicita, que coleta dados de licitações, e uma automação do ComprasNet para o Salesforce.<br/>
 Também fiz auditoria no Salesforce, fluxos no n8n e skills de IA para a equipe.</p>
 
