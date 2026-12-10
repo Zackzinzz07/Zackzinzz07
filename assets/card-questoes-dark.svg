@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="186" viewBox="0 0 440 186" role="img" aria-label="Banco de Questões">
+  <defs>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f141a"/>
+      <stop offset="100%" stop-color="#111b1e"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="438.5" height="184.5" rx="12" fill="url(#card-bg)" stroke="#10b981" stroke-opacity="0.52" stroke-width="1.2"/>
+  <rect x="22" y="1" width="76" height="2.5" rx="1.2" fill="#10b981"/>
+
+  <!-- Topo: categoria + metrica -->
+  <text x="22" y="34" fill="#34d399" font-size="10.5" font-weight="700" letter-spacing="0.8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">PRODUTO · CONCURSOS</text>
+  <rect x="296" y="18" width="122" height="22" rx="11" fill="#064e3b" stroke="#10b981" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="357.0" y="33" text-anchor="middle" fill="#a7f3d0" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">118k+ · CBMDF</text>
+
+  <!-- Titulo + descricao -->
+  <text x="22" y="70" fill="#f8fafc" font-size="20" font-weight="700" letter-spacing="-0.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Banco de Questões</text>
+  <text x="22" y="98" fill="#94a3b8" font-size="12.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Mais de 118 mil questões com geração de simulados em PDF.</text>
+  <text x="22" y="117" fill="#94a3b8" font-size="12.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Usado na preparação até a aprovação no concurso do CBMDF.</text>
+
+  <!-- Rodape -->
+  <line x1="22" y1="142" x2="418" y2="142" stroke="#1e2730" stroke-width="1"/>
+  <text x="22" y="165" fill="#64748b" font-size="11" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">Python · PDF · Dados</text>
+  <text x="418" y="165" text-anchor="end" fill="#34d399" font-size="11.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">Abrir repo →</text>
+</svg>
