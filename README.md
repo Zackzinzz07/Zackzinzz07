@@ -1,92 +1,35 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Isac Freitas — Full Stack Developer e AI Builder em Brasília" src="./assets/banner-dark.svg" width="100%" />
-</picture>
-
+<img src="assets/topo.svg" width="100%" alt="Isac Freitas, desenvolvedor full stack e AI builder em Brasília" />
 <br/>
+<h2>Sobre mim</h2>
+<p>Sou o Isac, moro em Brasília e curso Análise e Desenvolvimento de Sistemas no UniCEUB.<br/>
+Trabalho com desenvolvimento full stack: sistemas web, landing pages e automações para tirar trabalho manual do caminho.<br/>
+Hoje meu foco é atendimento com IA. Uso agentes no dia a dia para programar, e reviso e testo o que eles entregam.</p>
+<p><a href="https://linkedin.com/in/isac-salatiel"><b>linkedin.com/in/isac-salatiel</b></a></p>
+<h2>Ferramentas</h2>
+<p align="center"><code>linguagens</code>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" title="JavaScript" /></p>
+<p align="center"><code>front</code>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="32" height="32" alt="React" title="React" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/nextdotjs/8B949E" width="32" height="32" alt="Next.js" title="Next.js" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vuejs/vuejs-original.svg" width="32" height="32" alt="Vue" title="Vue" /></p>
+<p align="center"><code>back</code>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="32" height="32" alt="Node.js" title="Node.js" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/django/44B78B" width="32" height="32" alt="Django" title="Django" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" width="32" height="32" alt="FastAPI" title="FastAPI" /></p>
+<p align="center"><code>dados</code>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redis/redis-original.svg" width="32" height="32" alt="Redis" title="Redis" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg" width="32" height="32" alt="Supabase" title="Supabase" /></p>
+<p align="center"><code>infra</code>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" title="Docker" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/googlecloud/googlecloud-original.svg" width="32" height="32" alt="Google Cloud" title="Google Cloud" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" width="32" height="32" alt="Linux" title="Linux" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/githubactions/githubactions-original.svg" width="32" height="32" alt="GitHub Actions" title="GitHub Actions" /></p>
 
-Sou o **Isac**, moro em **Brasília (DF)** e curso Análise e Desenvolvimento de Sistemas no **UniCEUB**.
-Construo sistemas web, atendimento com IA e automações pensadas para tirar trabalho manual do caminho. Hoje meu foco é aplicar agentes em fluxos reais — usando IA no dia a dia para acelerar entregas, sempre revisando e testando o que vai para produção.
-
-**Contato:** [LinkedIn ↗](https://linkedin.com/in/isac-salatiel) · [Repositórios ↗](https://github.com/Zackzinzz07?tab=repositories)
-
----
-
-### `01` / Projetos em destaque
-
-<p align="center">
-  <a href="https://github.com/Zackzinzz07/simulAI">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-simulai-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-simulai-light.svg" />
-      <img alt="simulAI — 98% vs 29% de questões aproveitáveis com IA" src="./assets/card-simulai-dark.svg" width="49%" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/Zackzinzz07/banco-de-questoes">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-questoes-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-questoes-light.svg" />
-      <img alt="Banco de Questões — +118 mil questões e simulados em PDF" src="./assets/card-questoes-dark.svg" width="49%" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Zackzinzz07/dev-toolkit">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-toolkit-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-toolkit-light.svg" />
-      <img alt="dev-toolkit — skills para agentes e scripts do dia a dia" src="./assets/card-toolkit-dark.svg" width="49%" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/Zackzinzz07/carreiro-autopecas">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-carreiro-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-carreiro-light.svg" />
-      <img alt="Carreiro Auto Peças — landing page com motor 3D interativo" src="./assets/card-carreiro-dark.svg" width="49%" />
-    </picture>
-  </a>
-</p>
-
----
-
-### `02` / Experiência
-
-#### Mota & Advogados Associados — `Estágio em Tecnologia` · *out/2026 – atual*
-- Desenvolvimento do **atendente de IA no WhatsApp**, incluindo pipeline de leitura de anexos com **Gemini** (registro de mídia, controle de limite/cache e ocultação automática de números de documentos — em homologação).
-- Atuação no **CRM jurídico com agentes**, integrações externas e filas de processos.
-- `TypeScript` · `Next.js` · `PostgreSQL` · `Gemini` · `WhatsApp API` · `Docker`
-
-#### MTEC — `Estágio em Desenvolvimento` · *mai/2026 – out/2026*
-- Automações para o time de licitações públicas: **BotLicita** (coleta estruturada de licitações) e integração **ComprasNet → Salesforce**.
-- Auditoria técnica no Salesforce, fluxos no **n8n** e criação de skills de IA para produtividade interna da equipe.
-- `Python` · `FastAPI` · `Playwright` · `Redis` · `Salesforce` · `n8n`
-
----
-
-### `03` / Stack & fluxo com IA
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-  <img alt="Stack e ferramentas de Isac Freitas" src="./assets/stack-dark.svg" width="100%" />
-</picture>
-
+<h2>Experiência</h2>
+<h3>Mota &amp; Advogados Associados</h3>
+<p><i>Estágio em Tecnologia · out/2026 até hoje</i></p>
+<p>Trabalho no atendente de IA do WhatsApp. Minha parte recente foi a leitura de anexos: registrar a mídia que chega, ler com o Gemini, controlar limite e cache e esconder números de documentos. Está em homologação.<br/>
+Também participo do CRM jurídico com agentes e trabalho em integrações e filas de processos.</p>
+<p><code>TypeScript</code> <code>Next.js</code> <code>PostgreSQL</code> <code>Gemini</code> <code>WhatsApp API</code> <code>Docker</code></p>
+<h3>MTEC</h3>
+<p><i>Estágio em Desenvolvimento · mai/2026 a out/2026</i></p>
+<p>Automações para a equipe de licitações públicas: o BotLicita, que coleta dados de licitações, e uma automação do ComprasNet para o Salesforce.<br/>
+Também fiz auditoria no Salesforce, fluxos no n8n e skills de IA para a equipe.</p>
+<p><code>Python</code> <code>FastAPI</code> <code>Playwright</code> <code>Redis</code> <code>Salesforce</code> <code>n8n</code></p>
+<h2>Projetos</h2>
+<h3><a href="https://github.com/Zackzinzz07/simulAI">simulAI</a></h3>
+<p>Meu projeto open source para criar questões e simulados de concurso com IA, no estilo da banca e no nível que a pessoa pedir.<br/>
+No primeiro teste (preliminar, com avaliador automático), <b>98%</b> das questões feitas com o método foram aproveitáveis, contra <b>29%</b> sem ele.</p>
+<h3><a href="https://github.com/Zackzinzz07/banco-de-questoes">Banco de Questões</a></h3>
+<p>Mais de <b>118 mil</b> questões e geração de simulados em PDF. Usei na minha preparação até a aprovação no concurso do <b>CBMDF</b>.</p>
+<h3><a href="https://github.com/Zackzinzz07/dev-toolkit">dev-toolkit</a></h3>
+<p>As ferramentas que levo para qualquer computador: skills para agentes, scripts para várias contas e transcrição de áudio local.</p>
 <br/>
-
-<details>
-<summary><strong>Como trabalho com agentes no dia a dia</strong></summary>
-<br/>
-
-- Uso **Claude Code**, **Antigravity** e **Gemini** para prototipar rápido, automatizar tarefas repetitivas e explorar alternativas de arquitetura.
-- Todo código entregue passa por **revisão manual, validação de bordas e testes** — IA acelera a execução, mas a responsabilidade pela qualidade e segurança (como mascaramento de dados sensíveis e controle de custo/cache) continua sendo de engenharia.
-- Mantenho minhas skills, scripts e utilitários versionados no [`dev-toolkit`](https://github.com/Zackzinzz07/dev-toolkit).
-
-</details>
-
----
-
-<sub>O banner do topo acompanha o horário e o clima real de Brasília (DF) via GitHub Actions + Python · zero dependências externas.</sub>
+<img src="assets/rodape.svg" width="100%" alt="" />
