@@ -3,7 +3,8 @@
 <h2>About me</h2>
 <p>Desenvolvedor full stack em Brasília e estudante de Análise e Desenvolvimento de Sistemas no UniCEUB.<br/>
 Construo sistemas web, integrações e automações, com foco atual em atendimento com IA no WhatsApp.</p>
-<p><a href="https://linkedin.com/in/isac-salatiel"><b>linkedin.com/in/isac-salatiel</b></a></p>
+<p><a href="https://linkedin.com/in/isac-salatiel"><b>linkedin.com/in/isac-salatiel</b></a><br/>
+Portfólio em forma de jogo: <a href="https://zackzinzz.netlify.app"><b>zackzinzz.netlify.app</b></a></p>
 <h2>Tools</h2>
 <p align="center"><code>languages</code>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/ruby/ruby-original.svg" width="32" height="32" alt="Ruby" title="Ruby" /></p>
 <p align="center"><code>frontend</code>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="32" height="32" alt="React" title="React" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/nextdotjs/8B949E" width="32" height="32" alt="Next.js" title="Next.js" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vuejs/vuejs-original.svg" width="32" height="32" alt="Vue" title="Vue" /></p>
@@ -46,6 +47,10 @@ Construo sistemas web, integrações e automações, com foco atual em atendimen
 </ul>
 <p><code>Python</code> <code>FastAPI</code> <code>Playwright</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code> <code>Salesforce</code> <code>n8n</code></p>
 <h2>Projects</h2>
+<h3><a href="https://zackzinzz.netlify.app">Portfólio jogável</a></h3>
+<p>Meu portfólio em forma de jogo de plataforma: os blocos contam quem sou e, dentro dos canos, você liga as etapas do back-end de cada projeto.<br/>
+Arte, músicas e efeitos originais, sem framework.</p>
+<p><code>JavaScript</code> <code>Canvas</code> <code>WebAudio</code> <code>Netlify</code> <code>GitHub Actions</code></p>
 <h3><a href="https://github.com/Zackzinzz07/simulAI">simulAI</a></h3>
 <p>Meu projeto open source para criar questões e simulados de concurso com IA, no estilo da banca e no nível que a pessoa pedir.<br/>
 No primeiro teste (preliminar, com avaliador automático), <b>98%</b> das questões feitas com o método foram aproveitáveis, contra <b>29%</b> sem ele.</p>
