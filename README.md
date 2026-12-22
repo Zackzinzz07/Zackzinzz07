@@ -1,4 +1,6 @@
-<img src="assets/topo.svg" width="100%" alt="Isac Freitas, desenvolvedor full stack e AI builder em Brasília" />
+<h1 align="center">Isac Freitas</h1>
+
+<img src="assets/hero.svg" width="100%" alt="Isac em pixel art escrevendo, programando e olhando pela janela, com um gato no parapeito" />
 <br/>
 <h2>About me</h2>
 <p>Sou o Isac, moro em Brasília e curso Análise e Desenvolvimento de Sistemas no UniCEUB.<br/>
