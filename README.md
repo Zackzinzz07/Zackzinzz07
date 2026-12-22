@@ -4,7 +4,7 @@
 <p>Desenvolvedor full stack em Brasília e estudante de Análise e Desenvolvimento de Sistemas no UniCEUB.<br/>
 Construo sistemas web, integrações e automações, com foco atual em atendimento com IA no WhatsApp.</p>
 <p><a href="https://linkedin.com/in/isac-salatiel"><b>linkedin.com/in/isac-salatiel</b></a><br/>
-Portfólio em forma de jogo: <a href="https://zackzinzz.netlify.app"><b>zackzinzz.netlify.app</b></a><br/>
+<a href="https://zackzinzz.netlify.app"><b>portifólio</b></b></a><br/>
 <a href="https://www.youtube.com/@zackzinzz">YouTube</a> · <a href="https://www.instagram.com/zackzinzz/">Instagram</a></p>
 <h2>Tools</h2>
 <p align="center"><code>languages</code>&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/ruby/ruby-original.svg" width="32" height="32" alt="Ruby" title="Ruby" /></p>
